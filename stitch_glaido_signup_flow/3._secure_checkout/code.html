@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Checkout - Glaido</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;400;500;700;800&amp;family=Inter:wght@300;400;500;600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#e3dbff",
+                    "on-surface": "#1b1c1c",
+                    "primary-fixed": "#e6deff",
+                    "on-secondary-fixed-variant": "#891e00",
+                    "surface": "#fbf9f8",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#af300c",
+                    "surface-container-low": "#f5f3f2",
+                    "on-surface-variant": "#484456",
+                    "inverse-primary": "#cabeff",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#ffdbd2",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#eae8e7",
+                    "on-secondary-fixed": "#3c0800",
+                    "inverse-surface": "#303030",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e4e2e1",
+                    "surface-container": "#f0eded",
+                    "secondary-container": "#fe6941",
+                    "on-primary-fixed": "#1c0062",
+                    "surface-variant": "#e4e2e1",
+                    "outline-variant": "#c9c3da",
+                    "surface-tint": "#602cfa",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "inverse-on-surface": "#f3f0f0",
+                    "primary-container": "#6534ff",
+                    "tertiary-fixed": "#e4e2e1",
+                    "primary": "#4c00e2",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dcd9d9",
+                    "tertiary-container": "#636363",
+                    "error": "#ba1a1a",
+                    "tertiary": "#4b4b4b",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-secondary-container": "#611300",
+                    "surface-bright": "#fbf9f8",
+                    "on-primary-fixed-variant": "#4800d6",
+                    "on-secondary": "#ffffff",
+                    "background": "#fbf9f8",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "outline": "#797488",
+                    "primary-fixed-dim": "#cabeff",
+                    "secondary-fixed-dim": "#ffb4a1",
+                    "on-tertiary-container": "#e2dfdf",
+                    "on-background": "#1b1c1c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        body { font-family: 'Inter', sans-serif; }
+        h1, h2, h3, .headline { font-family: 'Manrope', sans-serif; }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex flex-col">
+<!-- TopAppBar -->
+<header class="bg-[#fbf9f8] dark:bg-neutral-950 flex items-center justify-between px-8 py-6 max-w-full mx-auto w-full docked full-width top-0 z-50">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[#6534FF] dark:text-[#8b63ff]" data-icon="settings_voice">settings_voice</span>
+<span class="text-2xl font-black tracking-tighter text-[#1b1c1c] dark:text-neutral-100">Glaido</span>
+</div>
+<nav class="hidden md:flex items-center gap-8 font-manrope tracking-tight font-medium">
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-[#6534FF] transition-colors duration-300" href="#">Plan</a>
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-[#6534FF] transition-colors duration-300" href="#">Details</a>
+<a class="text-[#6534FF] dark:text-[#8b63ff] font-bold border-b-2 border-[#6534FF]" href="#">Payment</a>
+</nav>
+<div class="flex items-center gap-4">
+<button class="text-sm font-semibold text-[#6534FF] active:scale-95 transition-transform">Sign In</button>
+</div>
+</header>
+<main class="flex-grow pt-12 pb-32 px-6 max-w-6xl mx-auto w-full">
+<!-- Progress Bar -->
+<div class="mb-16 max-w-xl mx-auto">
+<div class="flex justify-between mb-4">
+<span class="text-xs font-bold uppercase tracking-widest text-primary-container">Step 3 of 3</span>
+<span class="text-xs font-bold uppercase tracking-widest text-on-surface-variant">Finalizing Enrollment</span>
+</div>
+<div class="h-1 w-full bg-surface-container-high rounded-full overflow-hidden">
+<div class="h-full bg-gradient-to-r from-primary to-primary-container w-[100%]"></div>
+</div>
+</div>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+<!-- Left Column: Summary & Payment -->
+<div class="lg:col-span-7 space-y-12">
+<!-- Billing Info Form -->
+<section>
+<h2 class="text-2xl font-extrabold tracking-tight mb-8">Billing Information</h2>
+<div class="space-y-6">
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant ml-1">Full Name</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container/20 transition-all outline-none" placeholder="John Doe" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant ml-1">Email Address</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container/20 transition-all outline-none" placeholder="john@example.com" type="email"/>
+</div>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant ml-1">Street Address</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container/20 transition-all outline-none" placeholder="123 Sonic Avenue" type="text"/>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant ml-1">City</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container/20 transition-all outline-none" placeholder="London" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant ml-1">Postal Code</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container/20 transition-all outline-none" placeholder="E1 6AN" type="text"/>
+</div>
+<div class="space-y-2 col-span-2 md:col-span-1">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant ml-1">Country</label>
+<select class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container/20 transition-all outline-none appearance-none">
+<option>United Kingdom</option>
+<option>United States</option>
+<option>Germany</option>
+</select>
+</div>
+</div>
+</div>
+</section>
+<!-- Payment Method -->
+<section>
+<h2 class="text-2xl font-extrabold tracking-tight mb-8">Payment Method</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+<label class="relative flex items-center p-6 bg-surface-container-lowest rounded-xl cursor-pointer group hover:ring-2 ring-primary/20 transition-all shadow-[0_4px_20px_rgba(27,28,28,0.04)]">
+<input checked="" class="w-5 h-5 text-primary border-outline-variant focus:ring-primary" name="payment" type="radio"/>
+<div class="ml-4">
+<p class="font-bold text-on-surface">Credit Card</p>
+<div class="flex gap-2 mt-1">
+<span class="material-symbols-outlined text-sm text-on-surface-variant" data-icon="credit_card">credit_card</span>
+<span class="text-xs text-on-surface-variant">Visa, Mastercard, AMEX</span>
+</div>
+</div>
+</label>
+<label class="relative flex items-center p-6 bg-surface-container-low rounded-xl cursor-pointer group hover:ring-2 ring-primary/20 transition-all">
+<input class="w-5 h-5 text-primary border-outline-variant focus:ring-primary" name="payment" type="radio"/>
+<div class="ml-4">
+<p class="font-bold text-on-surface">PayPal</p>
+<div class="flex gap-2 mt-1">
+<span class="material-symbols-outlined text-sm text-on-surface-variant" data-icon="account_balance_wallet">account_balance_wallet</span>
+<span class="text-xs text-on-surface-variant">Fast &amp; Secure</span>
+</div>
+</div>
+</label>
+</div>
+<div class="mt-8 p-8 bg-surface-container-lowest rounded-xl shadow-[0_20px_40px_rgba(27,28,28,0.06)] space-y-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant ml-1">Card Number</label>
+<div class="relative">
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container/20 transition-all outline-none" placeholder="•••• •••• •••• ••••" type="text"/>
+<span class="material-symbols-outlined absolute right-4 top-4 text-on-surface-variant" data-icon="lock">lock</span>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-6">
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant ml-1">Expiry Date</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container/20 transition-all outline-none" placeholder="MM / YY" type="text"/>
+</div>
+<div class="space-y-2">
+<label class="text-xs font-bold uppercase tracking-wider text-on-surface-variant ml-1">CVC / CVV</label>
+<input class="w-full bg-surface-container-low border-none rounded-xl px-4 py-4 text-on-surface focus:ring-2 focus:ring-primary-container/20 transition-all outline-none" placeholder="123" type="text"/>
+</div>
+</div>
+</div>
+</section>
+</div>
+<!-- Right Column: Order Summary (Bento/Card) -->
+<div class="lg:col-span-5 lg:sticky lg:top-24">
+<div class="bg-surface-container-lowest rounded-xl shadow-[0_20px_40px_rgba(27,28,28,0.08)] overflow-hidden border border-outline-variant/10">
+<div class="p-8 border-b border-surface-container-low">
+<h3 class="text-xl font-extrabold tracking-tight mb-6">Order Summary</h3>
+<!-- Selected Plan -->
+<div class="flex justify-between items-start mb-6">
+<div>
+<span class="bg-primary/10 text-primary text-[10px] font-black uppercase tracking-widest px-2 py-1 rounded mb-2 inline-block">Pro Architect</span>
+<p class="text-lg font-bold text-on-surface">Sonic Enterprise Monthly</p>
+<p class="text-sm text-on-surface-variant">Unlimited high-fidelity transcription</p>
+</div>
+<p class="text-lg font-bold text-on-surface">$49.00</p>
+</div>
+<!-- Customizations -->
+<div class="space-y-4">
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-xs" data-icon="check_circle">check_circle</span>
+                                    Real-time API Access
+                                </span>
+<span class="text-on-surface font-medium">Included</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-xs" data-icon="check_circle">check_circle</span>
+                                    Custom Vocabulary (x5)
+                                </span>
+<span class="text-on-surface font-medium">+$10.00</span>
+</div>
+<div class="flex justify-between text-sm">
+<span class="text-on-surface-variant flex items-center gap-2">
+<span class="material-symbols-outlined text-xs" data-icon="check_circle">check_circle</span>
+                                    Priority Processing
+                                </span>
+<span class="text-on-surface font-medium">+$5.00</span>
+</div>
+</div>
+</div>
+<div class="p-8 bg-surface-container-low/30 space-y-4">
+<div class="flex justify-between text-on-surface-variant">
+<span>Subtotal</span>
+<span>$64.00</span>
+</div>
+<div class="flex justify-between text-on-surface-variant">
+<span>VAT (20%)</span>
+<span>$12.80</span>
+</div>
+<div class="pt-4 border-t border-surface-container-high flex justify-between items-center">
+<span class="text-xl font-extrabold tracking-tight">Total due today</span>
+<span class="text-3xl font-black text-primary tracking-tighter">$76.80</span>
+</div>
+<button class="w-full mt-8 py-5 bg-gradient-to-r from-primary to-primary-container text-white font-bold rounded-xl active:scale-95 transition-all shadow-xl shadow-primary/20">
+                            Complete Signup
+                        </button>
+<p class="text-[11px] text-center text-on-surface-variant px-4 leading-relaxed mt-4">
+                            By clicking 'Complete Signup', you agree to our Terms of Service and Privacy Policy. Your subscription will renew automatically.
+                        </p>
+</div>
+</div>
+<!-- Trust Badge -->
+<div class="mt-8 flex items-center justify-center gap-6 opacity-60">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg" data-icon="verified_user">verified_user</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">SSL Encrypted</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-lg" data-icon="workspace_premium">workspace_premium</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">30-Day Guarantee</span>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-4 bg-[#fbf9f8]/80 dark:bg-neutral-950/80 backdrop-blur-xl z-50 rounded-t-[0.75rem] shadow-[0_-20px_40px_rgba(27,28,28,0.06)] border-t border-neutral-200/20">
+<div class="flex flex-col items-center justify-center text-neutral-400 dark:text-neutral-600 grayscale active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="layers">layers</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Plan</span>
+</div>
+<div class="flex flex-col items-center justify-center text-neutral-400 dark:text-neutral-600 grayscale active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="tune">tune</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Details</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#6534FF] dark:text-[#8b63ff] scale-110 active:scale-90 transition-all duration-200">
+<span class="material-symbols-outlined" data-icon="payments" style="font-variation-settings: 'FILL' 1;">payments</span>
+<span class="font-manrope text-[10px] uppercase tracking-widest font-bold mt-1">Payment</span>
+</div>
+</nav>
+</body></html>

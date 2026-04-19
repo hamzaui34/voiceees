@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+
+<html class="light" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Glaido - Workspace Customization</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&amp;family=Manrope:wght@500;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            "colors": {
+                    "on-primary-container": "#e3dbff",
+                    "on-surface": "#1b1c1c",
+                    "primary-fixed": "#e6deff",
+                    "on-secondary-fixed-variant": "#891e00",
+                    "surface": "#fbf9f8",
+                    "on-tertiary": "#ffffff",
+                    "secondary": "#af300c",
+                    "surface-container-low": "#f5f3f2",
+                    "on-surface-variant": "#484456",
+                    "inverse-primary": "#cabeff",
+                    "on-primary": "#ffffff",
+                    "secondary-fixed": "#ffdbd2",
+                    "error-container": "#ffdad6",
+                    "surface-container-high": "#eae8e7",
+                    "on-secondary-fixed": "#3c0800",
+                    "inverse-surface": "#303030",
+                    "on-error": "#ffffff",
+                    "surface-container-highest": "#e4e2e1",
+                    "surface-container": "#f0eded",
+                    "secondary-container": "#fe6941",
+                    "on-primary-fixed": "#1c0062",
+                    "surface-variant": "#e4e2e1",
+                    "outline-variant": "#c9c3da",
+                    "surface-tint": "#602cfa",
+                    "on-tertiary-fixed-variant": "#474747",
+                    "inverse-on-surface": "#f3f0f0",
+                    "primary-container": "#6534ff",
+                    "tertiary-fixed": "#e4e2e1",
+                    "primary": "#4c00e2",
+                    "surface-container-lowest": "#ffffff",
+                    "surface-dim": "#dcd9d9",
+                    "tertiary-container": "#636363",
+                    "error": "#ba1a1a",
+                    "tertiary": "#4b4b4b",
+                    "on-tertiary-fixed": "#1b1c1c",
+                    "on-secondary-container": "#611300",
+                    "surface-bright": "#fbf9f8",
+                    "on-primary-fixed-variant": "#4800d6",
+                    "on-secondary": "#ffffff",
+                    "background": "#fbf9f8",
+                    "on-error-container": "#93000a",
+                    "tertiary-fixed-dim": "#c8c6c6",
+                    "outline": "#797488",
+                    "primary-fixed-dim": "#cabeff",
+                    "secondary-fixed-dim": "#ffb4a1",
+                    "on-tertiary-container": "#e2dfdf",
+                    "on-background": "#1b1c1c"
+            },
+            "borderRadius": {
+                    "DEFAULT": "0.125rem",
+                    "lg": "0.25rem",
+                    "xl": "0.5rem",
+                    "full": "0.75rem"
+            },
+            "fontFamily": {
+                    "headline": ["Manrope"],
+                    "body": ["Inter"],
+                    "label": ["Inter"]
+            }
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 24px;
+            height: 24px;
+            background: #4c00e2;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 4px solid #ffffff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface font-body text-on-surface">
+<!-- TopAppBar -->
+<header class="bg-[#fbf9f8] dark:bg-neutral-950 flex items-center justify-between px-8 py-6 max-w-full mx-auto w-full docked full-width top-0 z-50">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-[#6534FF] dark:text-[#8b63ff]" data-icon="settings_voice">settings_voice</span>
+<span class="text-2xl font-black tracking-tighter text-[#1b1c1c] dark:text-neutral-100 font-headline">Glaido</span>
+</div>
+<div class="hidden md:flex items-center gap-8">
+<nav class="flex gap-6 font-manrope tracking-tight font-medium">
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-[#6534FF] transition-colors duration-300" href="#">Features</a>
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-[#6534FF] transition-colors duration-300" href="#">Enterprise</a>
+<a class="text-neutral-500 dark:text-neutral-400 hover:text-[#6534FF] transition-colors duration-300" href="#">Support</a>
+</nav>
+<button class="text-[#6534FF] dark:text-[#8b63ff] font-bold active:scale-95 transition-transform">Sign In</button>
+</div>
+</header>
+<main class="min-h-screen pt-12 pb-32 px-6">
+<div class="max-w-5xl mx-auto">
+<!-- Progress Stepper -->
+<div class="mb-12 flex flex-col items-center">
+<div class="w-full max-w-md bg-surface-container-low h-1.5 rounded-full overflow-hidden">
+<div class="bg-primary h-full w-2/3"></div>
+</div>
+<div class="mt-4 flex justify-between w-full max-w-md text-xs font-label uppercase tracking-widest font-bold text-on-surface-variant">
+<span>Plan Selection</span>
+<span class="text-primary">Workspace Setup</span>
+<span class="opacity-40">Review</span>
+</div>
+</div>
+<!-- Header Content -->
+<div class="mb-12">
+<h1 class="text-5xl font-headline font-extrabold tracking-tight text-on-surface mb-4">Sculpt Your Sound.</h1>
+<p class="text-on-surface-variant text-lg max-w-2xl leading-relaxed">Customize your workspace environment for maximum precision. Every setting adjusts our neural engine to better understand your specific context.</p>
+</div>
+<!-- Bento Grid Customization -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-6">
+<!-- Language Selection -->
+<div class="md:col-span-4 bg-surface-container-low rounded-xl p-8 flex flex-col justify-between">
+<div>
+<div class="w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="language">language</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-2">Primary Language</h3>
+<p class="text-on-surface-variant text-sm mb-6">Optimizes transcription for regional nuances.</p>
+</div>
+<div class="relative">
+<select class="w-full bg-surface-container-lowest border-none rounded-xl py-4 px-4 text-on-surface focus:ring-2 focus:ring-primary/20 appearance-none font-medium">
+<option>English (US)</option>
+<option>English (UK)</option>
+<option>Spanish (LatAm)</option>
+<option>French (Standard)</option>
+<option>German (Modern)</option>
+</select>
+<span class="material-symbols-outlined absolute right-4 top-4 pointer-events-none text-on-surface-variant" data-icon="expand_more">expand_more</span>
+</div>
+</div>
+<!-- Monthly Volume Slider -->
+<div class="md:col-span-8 bg-surface-container-low rounded-xl p-8">
+<div class="flex justify-between items-start mb-8">
+<div>
+<div class="w-12 h-12 bg-surface-container-lowest rounded-xl flex items-center justify-center mb-6">
+<span class="material-symbols-outlined text-primary" data-icon="query_stats">query_stats</span>
+</div>
+<h3 class="text-xl font-headline font-bold mb-2">Monthly Volume</h3>
+<p class="text-on-surface-variant text-sm">Predict your needs for scalable processing.</p>
+</div>
+<div class="text-right">
+<span class="text-4xl font-headline font-black text-primary">500</span>
+<span class="text-on-surface-variant font-bold text-sm block uppercase tracking-wider">Hours / Mo</span>
+</div>
+</div>
+<div class="relative pt-6">
+<input class="w-full h-1.5 bg-surface-container-highest rounded-full appearance-none cursor-pointer" max="2000" min="10" type="range" value="500"/>
+<div class="flex justify-between mt-4 text-[10px] font-bold text-on-surface-variant uppercase tracking-widest">
+<span>10 Hours</span>
+<span>Enterprise Scale</span>
+</div>
+</div>
+</div>
+<!-- Add-ons Section -->
+<div class="md:col-span-12 grid grid-cols-1 md:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest p-8 rounded-xl ring-1 ring-outline-variant/10 hover:ring-primary/20 transition-all cursor-pointer group">
+<div class="flex justify-between items-center mb-6">
+<div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="closed_caption">closed_caption</span>
+</div>
+<div class="w-6 h-6 rounded-full border-2 border-primary-container flex items-center justify-center bg-primary text-white">
+<span class="material-symbols-outlined text-xs" data-icon="check" style="font-variation-settings: 'wght' 700;">check</span>
+</div>
+</div>
+<h4 class="font-headline font-bold text-lg mb-2">Live Captions</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Zero-latency visual overlays for streaming and meetings.</p>
+<span class="text-primary font-bold text-sm">Included</span>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl ring-1 ring-outline-variant/10 hover:ring-primary/20 transition-all cursor-pointer group">
+<div class="flex justify-between items-center mb-6">
+<div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="dictionary">dictionary</span>
+</div>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center"></div>
+</div>
+<h4 class="font-headline font-bold text-lg mb-2">Custom Vocabulary</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Input industry-specific jargon and brand names.</p>
+<span class="text-on-surface-variant font-bold text-sm">+$19/mo</span>
+</div>
+<div class="bg-surface-container-lowest p-8 rounded-xl ring-1 ring-outline-variant/10 hover:ring-primary/20 transition-all cursor-pointer group">
+<div class="flex justify-between items-center mb-6">
+<div class="w-10 h-10 bg-primary/10 rounded-lg flex items-center justify-center group-hover:bg-primary group-hover:text-white transition-colors">
+<span class="material-symbols-outlined" data-icon="lock">lock</span>
+</div>
+<div class="w-6 h-6 rounded-full border-2 border-outline-variant flex items-center justify-center"></div>
+</div>
+<h4 class="font-headline font-bold text-lg mb-2">PII Masking</h4>
+<p class="text-on-surface-variant text-sm leading-relaxed mb-4">Automatically redact sensitive information.</p>
+<span class="text-on-surface-variant font-bold text-sm">+$45/mo</span>
+</div>
+</div>
+</div>
+<!-- Footer Action -->
+<div class="mt-16 flex flex-col md:flex-row items-center justify-between p-8 bg-surface-container-low rounded-xl gap-8">
+<div class="flex items-center gap-6">
+<div class="flex -space-x-3">
+<img class="w-12 h-12 rounded-full border-4 border-surface-container-low object-cover" data-alt="portrait of a young female professional with thoughtful expression in soft daylight" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBF26GbHW-uWmR4Znjint48L1zWZglk4HGoav8JJhOMB5k9CBOcl3NgMUpmQL2qU9FO4JtW1_xY-cq56v2LfHOivX8R9PCD-hpS5NJOoQgcjZXgsziFb4V5pb6ANGa3_M4jmWHVrJaQ-qRZd6chY9hoPoVSMZZ0EA-iNGYklojaBywmGDhlLzLgK7TU_2yPg31Uh3xvq4vCwBjZWgMWvcPurjtXdVpu3jLG4G_3xipVaCE9oMhWmut2VIc-CyVIfr9YfjyK7lao1PM"/>
+<img class="w-12 h-12 rounded-full border-4 border-surface-container-low object-cover" data-alt="smiling middle-aged man in a professional setting with warm side lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAAkgDil1ET2JYivZie-IjO_RvB9HTW40u9NMNvQ1rkPNvSE8I1biI06ff5EBGKWpoFYB1khYQJ0ZQC9lcVDfhVTtd9I_QbDRHY3lw2sW6gaOgOauxKLlJTGZAxk8q3xzV0AyYrJl4cI_AGyZWb6_0ImVo1zdHp3K2BF3_Q4Bl0dIjdoe99xGJfPHC_cslCYGyOPfAxFrhOfto8jORTZB5GNkZl_ny3h5i92NqBwEdqP18F8Hz1WTJ8SAp3itLftpuW85YrV1tS6yo"/>
+</div>
+<p class="text-on-surface-variant text-sm max-w-xs">Join 4,000+ architects of sound refining their workflow today.</p>
+</div>
+<button class="w-full md:w-auto px-10 py-5 bg-gradient-to-br from-primary to-primary-container text-white rounded-xl font-headline font-bold text-lg shadow-xl hover:scale-[1.02] active:scale-95 transition-all">
+                    Continue to Checkout
+                </button>
+</div>
+</div>
+</main>
+<!-- BottomNavBar (Mobile Only) -->
+<nav class="md:hidden fixed bottom-0 left-0 w-full flex justify-around items-center h-20 px-4 bg-[#fbf9f8]/80 dark:bg-neutral-950/80 backdrop-blur-xl z-50 rounded-t-[0.75rem] shadow-[0_-20px_40px_rgba(27,28,28,0.06)] border-t border-neutral-200/20">
+<div class="flex flex-col items-center justify-center text-neutral-400 dark:text-neutral-600 grayscale font-manrope text-[10px] uppercase tracking-widest font-bold">
+<span class="material-symbols-outlined mb-1" data-icon="layers">layers</span>
+<span>Plan</span>
+</div>
+<div class="flex flex-col items-center justify-center text-[#6534FF] dark:text-[#8b63ff] scale-110 transition-all font-manrope text-[10px] uppercase tracking-widest font-bold">
+<span class="material-symbols-outlined mb-1" data-icon="tune" style="font-variation-settings: 'FILL' 1;">tune</span>
+<span>Details</span>
+</div>
+<div class="flex flex-col items-center justify-center text-neutral-400 dark:text-neutral-600 grayscale font-manrope text-[10px] uppercase tracking-widest font-bold">
+<span class="material-symbols-outlined mb-1" data-icon="payments">payments</span>
+<span>Payment</span>
+</div>
+</nav>
+</body></html>
